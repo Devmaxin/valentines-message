@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Maxin ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(135deg, #ffd6e8 0%, #ffe5f0 50%, #fff0f5 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating hearts animation */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            animation: float 15s infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 20%; animation-delay: 2s; }
+        .heart:nth-child(3) { left: 30%; animation-delay: 4s; }
+        .heart:nth-child(4) { left: 40%; animation-delay: 1s; }
+        .heart:nth-child(5) { left: 50%; animation-delay: 3s; }
+        .heart:nth-child(6) { left: 60%; animation-delay: 5s; }
+        .heart:nth-child(7) { left: 70%; animation-delay: 2.5s; }
+        .heart:nth-child(8) { left: 80%; animation-delay: 4.5s; }
+        .heart:nth-child(9) { left: 90%; animation-delay: 1.5s; }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.3);
+            max-width: 600px;
+            margin: 20px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 182, 193, 0.5);
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            color: #d946a6;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(217, 70, 166, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #ec4899;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            margin: 30px 0;
+        }
+
+        .message {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #6b2847;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 240, 245, 0.7);
+            border-radius: 15px;
+            border-left: 4px solid #ec4899;
+        }
+
+        .rose {
+            font-size: 4em;
+            margin: 20px 0;
+            animation: spin 3s infinite;
+        }
+
+        @keyframes spin {
+            0%, 100% {
+                transform: rotate(-5deg);
+            }
+            50% {
+                transform: rotate(5deg);
+            }
+        }
+
+        .decorative-hearts {
+            font-size: 2em;
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .decorative-hearts span {
+            animation: bounce 1s infinite;
+            display: inline-block;
+        }
+
+        .decorative-hearts span:nth-child(1) { animation-delay: 0s; color: #ff1744; }
+        .decorative-hearts span:nth-child(2) { animation-delay: 0.2s; color: #f50057; }
+        .decorative-hearts span:nth-child(3) { animation-delay: 0.4s; color: #d946a6; }
+        .decorative-hearts span:nth-child(4) { animation-delay: 0.6s; color: #ec4899; }
+        .decorative-hearts span:nth-child(5) { animation-delay: 0.8s; color: #ff69b4; }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .signature {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid rgba(236, 72, 153, 0.3);
+            font-size: 1.5em;
+            color: #be185d;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 1em;
+            color: #be185d;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+            z-index: 20;
+        }
+
+        /* Corner decorations */
+        .corner-decoration {
+            position: absolute;
+            font-size: 3em;
+            opacity: 0.2;
+        }
+
+        .top-left {
+            top: 10px;
+            left: 10px;
+        }
+
+        .top-right {
+            top: 10px;
+            right: 10px;
+        }
+
+        .bottom-left {
+            bottom: 10px;
+            left: 10px;
+        }
+
+        .bottom-right {
+            bottom: 10px;
+            right: 10px;
+        }
+
+        .celebration {
+            font-size: 5em;
+            margin: 30px 0;
+            animation: celebrate 1s infinite;
+        }
+
+        @keyframes celebrate {
+            0%, 100% {
+                transform: scale(1) rotate(0deg);
+            }
+            25% {
+                transform: scale(1.2) rotate(-10deg);
+            }
+            75% {
+                transform: scale(1.2) rotate(10deg);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            .message {
+                font-size: 1em;
+            }
+            .container {
+                padding: 30px 20px;
+            }
+            .celebration {
+                font-size: 3.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="heart">❤️</div>
+    <div class="heart">💕</div>
+    <div class="heart">💖</div>
+    <div class="heart">💗</div>
+    <div class="heart">💝</div>
+    <div class="heart">💞</div>
+    <div class="heart">💓</div>
+    <div class="heart">💘</div>
+    <div class="heart">❤️</div>
+
+    <div class="container">
+        <!-- Corner decorations -->
+        <div class="corner-decoration top-left">🌹</div>
+        <div class="corner-decoration top-right">💐</div>
+        <div class="corner-decoration bottom-left">🌺</div>
+        <div class="corner-decoration bottom-right">🌸</div>
+
+        <div class="celebration">🎉</div>
+
+        <div class="header">
+            <h1>💝 Happy Valentine's Day 💝</h1>
+            <div class="subtitle">A special message for you</div>
+        </div>
+
+        <div class="content">
+            <div class="decorative-hearts">
+                <span>💖</span>
+                <span>💕</span>
+                <span>❤️</span>
+                <span>💕</span>
+                <span>💖</span>
+            </div>
+
+            <div class="rose">🌹</div>
+
+            <div class="message">
+                In a world full of ordinary moments<br>
+                you make everything extraordinary.<br>
+                Every time with you is a gift,<br>
+                and today I celebrate you and the friendship we share.<br><br>
+                May your heart be filled with joy<br>
+                and may you always know how truly special you are.
+            </div>
+
+            <div class="decorative-hearts">
+                <span>💗</span>
+                <span>💓</span>
+                <span>💘</span>
+                <span>💓</span>
+                <span>💗</span>
+            </div>
+
+            <div class="signature">
+                With all my love,<br>
+                ~ Maxin ❤️
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        From Maxin 💕
+    </div>
+
+    <!-- Audio element - place shivers.mp3 in the same folder as this HTML file -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="shivers.mp3" type="audio/mpeg">
+        <source src="shivers.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Click overlay to trigger music -->
+    <div id="clickOverlay" style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(5px);
+        z-index: 10000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    ">
+        <div style="
+            background: rgba(255, 255, 255, 0.98);
+            padding: 50px 70px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.5);
+            text-align: center;
+            animation: pulseGlow 1.5s infinite;
+        ">
+            <div style="font-size: 4em; margin-bottom: 20px;">🎵</div>
+            <div style="font-size: 1.8em; color: #d946a6; font-weight: bold; font-family: 'Georgia', serif; margin-bottom: 15px;">
+                Click to Play Music
+            </div>
+            <div style="font-size: 1.1em; color: #6b2847; font-family: 'Georgia', serif;">
+                Shivers - Ed Sheeran
+            </div>
+        </div>
+    </div>
+
+    <style>
+        @keyframes pulseGlow {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 20px 60px rgba(255, 105, 180, 0.5);
+            }
+            50% {
+                transform: scale(1.02);
+                box-shadow: 0 25px 70px rgba(255, 105, 180, 0.7);
+            }
+        }
+
+        /* Music control button (shows after click) */
+        #musicControl {
+            position: fixed;
+            bottom: 70px;
+            right: 30px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+            z-index: 1000;
+            font-family: 'Georgia', serif;
+            font-weight: bold;
+            display: none;
+            transition: all 0.3s ease;
+        }
+
+        #musicControl:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(16, 185, 129, 0.6);
+        }
+    </style>
+
+    <button id="musicControl" onclick="toggleMusic()">🎵 Pause</button>
+
+    <script>
+        const audio = document.getElementById('backgroundMusic');
+        const overlay = document.getElementById('clickOverlay');
+        const musicControl = document.getElementById('musicControl');
+        let isPlaying = false;
+
+        // Set volume
+        audio.volume = 0.7;
+
+        // Play music when overlay is clicked
+        overlay.addEventListener('click', function() {
+            audio.play().then(() => {
+                isPlaying = true;
+                overlay.style.display = 'none';
+                musicControl.style.display = 'block';
+            }).catch(err => {
+                console.error('Audio play failed:', err);
+                alert('Could not play audio. Make sure shivers.mp3 is in the same folder as this HTML file.');
+            });
+        });
+
+        // Toggle music function
+        function toggleMusic() {
+            if (isPlaying) {
+                audio.pause();
+                musicControl.innerHTML = '🎵 Play';
+                musicControl.style.background = 'linear-gradient(135deg, #ec4899 0%, #d946a6 100%)';
+                isPlaying = false;
+            } else {
+                audio.play();
+                musicControl.innerHTML = '🎵 Pause';
+                musicControl.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
+                isPlaying = true;
+            }
+        }
+
+        // Ensure audio is loaded
+        audio.addEventListener('loadeddata', function() {
+            console.log('Audio loaded and ready');
+        });
+
+        audio.addEventListener('error', function(e) {
+            console.error('Audio loading error - make sure shivers.mp3 is in the same folder');
+        });
+    </script>
+</body>
+</html>

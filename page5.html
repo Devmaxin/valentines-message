@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Maxin ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(135deg, #ffd6e8 0%, #ffe5f0 50%, #fff0f5 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating hearts animation */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            animation: float 15s infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 20%; animation-delay: 2s; }
+        .heart:nth-child(3) { left: 30%; animation-delay: 4s; }
+        .heart:nth-child(4) { left: 40%; animation-delay: 1s; }
+        .heart:nth-child(5) { left: 50%; animation-delay: 3s; }
+        .heart:nth-child(6) { left: 60%; animation-delay: 5s; }
+        .heart:nth-child(7) { left: 70%; animation-delay: 2.5s; }
+        .heart:nth-child(8) { left: 80%; animation-delay: 4.5s; }
+        .heart:nth-child(9) { left: 90%; animation-delay: 1.5s; }
+
+        .container {
+            text-align: center;
+            padding: 60px 40px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.3);
+            max-width: 600px;
+            margin: 20px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 182, 193, 0.5);
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message {
+            font-size: 2.2em;
+            color: #d946a6;
+            line-height: 1.8;
+            margin-bottom: 50px;
+            font-weight: bold;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.3em;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);
+            transition: all 0.3s ease;
+            font-family: 'Georgia', serif;
+            font-weight: bold;
+        }
+
+        .btn-yes {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .btn-yes:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(16, 185, 129, 0.6);
+        }
+
+        .btn-no {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            position: relative;
+        }
+
+        .btn-no:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(239, 68, 68, 0.6);
+        }
+
+        .decorative-hearts {
+            font-size: 2em;
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .decorative-hearts span {
+            animation: bounce 1s infinite;
+            display: inline-block;
+        }
+
+        .decorative-hearts span:nth-child(1) { animation-delay: 0s; color: #ff1744; }
+        .decorative-hearts span:nth-child(2) { animation-delay: 0.2s; color: #f50057; }
+        .decorative-hearts span:nth-child(3) { animation-delay: 0.4s; color: #d946a6; }
+        .decorative-hearts span:nth-child(4) { animation-delay: 0.6s; color: #f50057; }
+        .decorative-hearts span:nth-child(5) { animation-delay: 0.8s; color: #ff1744; }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .emoji {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .message {
+                font-size: 1.7em;
+            }
+            .container {
+                padding: 40px 30px;
+            }
+            .button-container {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="heart">❤️</div>
+    <div class="heart">💕</div>
+    <div class="heart">💖</div>
+    <div class="heart">💗</div>
+    <div class="heart">💝</div>
+    <div class="heart">💞</div>
+    <div class="heart">💓</div>
+    <div class="heart">💘</div>
+    <div class="heart">❤️</div>
+
+    <div class="container">
+        <div class="decorative-hearts">
+            <span>💖</span>
+            <span>💕</span>
+            <span>❤️</span>
+            <span>💕</span>
+            <span>💖</span>
+        </div>
+
+        <div class="emoji">💝</div>
+
+        <div class="message">
+            Would you be my Valentine?
+        </div>
+
+        <div class="button-container">
+            <button class="btn btn-yes" id="yesBtn" onclick="acceptValentine()">Yes</button>
+            <button class="btn btn-no" id="noBtn" onclick="moveNoButton()">No</button>
+        </div>
+    </div>
+
+    <script>
+        let noClickCount = 0;
+
+        function acceptValentine() {
+            window.location.href = 'final.html';
+        }
+
+        function moveNoButton() {
+            noClickCount++;
+            const noBtn = document.getElementById('noBtn');
+            const yesBtn = document.getElementById('yesBtn');
+            
+            if (noClickCount === 1) {
+                // First click: move to top and increase yes button size
+                noBtn.style.position = 'fixed';
+                noBtn.style.top = '20px';
+                noBtn.style.left = '50%';
+                noBtn.style.transform = 'translateX(-50%)';
+                
+                yesBtn.style.padding = '25px 70px';
+                yesBtn.style.fontSize = '1.6em';
+            } else if (noClickCount === 2) {
+                // Second click: move to bottom and increase yes button size more
+                noBtn.style.position = 'fixed';
+                noBtn.style.top = 'auto';
+                noBtn.style.bottom = '20px';
+                noBtn.style.left = '50%';
+                noBtn.style.transform = 'translateX(-50%)';
+                
+                yesBtn.style.padding = '35px 90px';
+                yesBtn.style.fontSize = '2em';
+            } else if (noClickCount === 3) {
+                // Third click: disappear
+                noBtn.style.display = 'none';
+                
+                yesBtn.style.padding = '45px 110px';
+                yesBtn.style.fontSize = '2.5em';
+            }
+        }
+    </script>
+</body>
+</html>
